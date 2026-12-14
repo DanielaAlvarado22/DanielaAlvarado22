@@ -1,48 +1,38 @@
-<h1 align="center">Hola, soy Daniela 👋</h1>
+# Daniela Alvarado
 
-<p align="center">
-  Desarrollo web · Inteligencia artificial · UX/UI
-</p>
+Desarrollo web · Inteligencia artificial · Diseño UX/UI
 
 ---
 
-Estudio la **Maestría en Inteligencia Artificial** y me gusta construir cosas que la gente quiera usar. Me interesa la parte donde se juntan el **diseño de interfaces** y la **programación**: pensar cómo se siente una app antes de escribir la primera línea de código.
+Estudio la Maestría en Inteligencia Artificial. Me interesa desarrollar aplicaciones que combinen una buena experiencia de usuario con una base técnica sólida, desde el diseño de la interfaz hasta la implementación y el despliegue.
 
-- 🎨 Me encanta el **UX/UI**: prototipar, cuidar los detalles y que todo funcione bien en el celular.
-- 🤖 Exploro **IA aplicada**: RAG, agentes y modelos de lenguaje.
-- 🎮 Juego Pokémon y hago herramientas para mis propios juegos.
+**Áreas de interés**
 
-## 🚀 Proyectos destacados
+- Diseño de interfaces y experiencia de usuario, con enfoque en accesibilidad y uso en dispositivos móviles.
+- Inteligencia artificial aplicada: generación aumentada por recuperación (RAG), agentes y modelos de lenguaje.
+- Desarrollo web full stack con TypeScript y servicios en la nube.
 
-### [🎮 Bitácora gamer](https://github.com/DanielaAlvarado22/bitacora-gamer) · [ver en vivo](https://danielaalvarado22.github.io/bitacora-gamer/)
-Mi diario de videojuegos: un feed estilo red social para guardar avances (foto, cómo me siento y qué pasó) y una sección privada para llevar la Pokédex de Paldea, con cadenas evolutivas y niveles sacados de PokéAPI.
+## Proyectos destacados
 
-`React` `TypeScript` `Supabase` `PostgreSQL + RLS` `PokéAPI` `GitHub Actions`
+### [Bitácora gamer](https://github.com/DanielaAlvarado22/bitacora-gamer)
 
-### [🔎 RAG de cámaras y fotografía](https://github.com/DanielaAlvarado22/MIA/tree/main/08_Proyecto_Final)
-Sistema de generación aumentada por recuperación que responde preguntas usando solo sus documentos, con citas, y se abstiene cuando no encuentra la respuesta. Proyecto final de Introducción a la IA.
+Aplicación web para registrar avances en videojuegos. Incluye un feed de publicaciones con imágenes y estado de ánimo, perfiles por usuario con temas de color y una sección privada para dar seguimiento a la Pokédex de Paldea, con cadenas evolutivas, filtros por versión y selección múltiple.
 
-`Python` `FastAPI` `Streamlit` `ChromaDB` `Gemini`
+- **Tecnologías:** React, TypeScript, Supabase (PostgreSQL con Row Level Security, autenticación y almacenamiento), PokéAPI, GitHub Actions.
+- **Demo:** [danielaalvarado22.github.io/bitacora-gamer](https://danielaalvarado22.github.io/bitacora-gamer/)
 
-### [🧠 Introducción a la Inteligencia Artificial](https://github.com/DanielaAlvarado22/MIA)
-Ejercicios de la maestría: agentes, búsqueda informada y no informada, perceptrón multicapa, visión computacional y K-medias.
+### [Sistema RAG sobre cámaras y fotografía](https://github.com/DanielaAlvarado22/MIA/tree/main/08_Proyecto_Final)
 
-`Python` `NumPy` `PyTorch`
+Sistema de generación aumentada por recuperación que responde preguntas a partir de un conjunto de documentos, cita sus fuentes y se abstiene cuando la información no está disponible. Proyecto final de la materia Introducción a la Inteligencia Artificial.
 
-## 🛠️ Con lo que trabajo
+- **Tecnologías:** Python, FastAPI, Streamlit, ChromaDB, Gemini.
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-</p>
+## Tecnologías
 
-## 🌱 Ahora mismo
-
-- Jugando **Pokémon Escarlata** y llenando la Pokédex con mi propia app.
-- Aprendiendo más sobre agentes de IA y diseño de interfaces.
+| Área | Herramientas |
+| --- | --- |
+| Lenguajes | TypeScript, Python, Kotlin |
+| Frontend | React, Vite |
+| Backend y datos | FastAPI, Supabase, PostgreSQL |
+| Análisis de datos | Power BI |
+| Herramientas | Git, GitHub Actions |
